@@ -97,6 +97,7 @@
       ],
       "featureList": [
         "Spielpassung H7/g6 berechnen – Ø 25 mm",
+        "Toleranzen H7 und g6 – Tabelle von 6 bis 80 mm",
         "Übermaß und Pressverband – Schrumpfsitz 60 H7/s6",
         "So rechnen Sie die Beispiele selbst nach"
       ]
@@ -250,7 +251,7 @@
         <div class="hero-grid">
           <div>
             <div class="eyebrow">Passungsrechner nach ISO 286</div>
-            <h1>Passung <em>berechnen</em> nach ISO 286 – mit Selbstprüfung.</h1>
+            <h1><em>Passungsrechner</em> nach ISO 286 – Passung berechnen mit Selbstprüfung.</h1>
             <p class="lead">Mit <strong>DT-ProfiPassung</strong> ermitteln Sie Grenzmaße, Abmaße, Spiel und Übermaß für Passungen nach ISO 286. Zusätzlich rechnet das Programm Pressverbände nach DIN 7190 und Allgemeintoleranzen nach ISO 2768 – jeder Schritt mit Formel, Werten und Quelle.</p>
             <div class="actions">
               <a class="button primary" href="https://dietertepe.github.io/dt-profipassung-web/DT-ProfiPassung_Testversion.html">Testversion jetzt starten <span aria-hidden="true">→</span></a>
@@ -329,6 +330,15 @@
             <div class="formula task-f">Mindestspiel = EI − es = 0 − (−7) = 7 µm</div>
             <div class="formula task-f">Höchstspiel = ES − ei = 21 − (−20) = 41 µm</div>
           </article>
+          <article class="task" id="toleranzen-h7-g6">
+            <h3>Toleranzen H7 und g6 – Tabelle von 6 bis 80 mm</h3>
+            <p>Die häufigste Spielpassung im Maschinenbau: Bohrung H7, Welle g6. Die Abmaße nach ISO 286-2 in µm – andere Nennmaße und Toleranzklassen berechnet der Passungsrechner direkt, mit Grenzmaßen, Spiel oder Übermaß.</p>
+            <div class="formula task-f">über 6 bis 10 mm: H7 +15 / 0 · g6 −5 / −14 → Spiel 5 … 29 µm</div>
+            <div class="formula task-f">über 10 bis 18 mm: H7 +18 / 0 · g6 −6 / −17 → Spiel 6 … 35 µm</div>
+            <div class="formula task-f">über 18 bis 30 mm: H7 +21 / 0 · g6 −7 / −20 → Spiel 7 … 41 µm</div>
+            <div class="formula task-f">über 30 bis 50 mm: H7 +25 / 0 · g6 −9 / −25 → Spiel 9 … 50 µm</div>
+            <div class="formula task-f">über 50 bis 80 mm: H7 +30 / 0 · g6 −10 / −29 → Spiel 10 … 59 µm</div>
+          </article>
           <article class="task" id="pressverband">
             <h3>Übermaß und Pressverband – Schrumpfsitz 60 H7/s6</h3>
             <p>Zahnrad aus Stahl auf Stahlwelle Ø 60 mm, Nabenaußen-Ø 120 mm, Fugenlänge 50 mm, trocken (µ ≈ 0,14), gefordert 250 N·m. Nach DIN 7190 berechnet das Programm Fugendruck, übertragbares Moment, Einpresskraft und Fügetemperatur.</p>
@@ -399,6 +409,10 @@
           <details>
             <summary>Was bedeutet H7/g6?</summary>
             <p>H7 ist das Toleranzfeld der Bohrung (Grundabmaß H, untere Abweichung 0, Toleranzgrad IT7), g6 das der Welle. Zusammen ergibt das eine Spielpassung: Bei Ø 25 mm liegt das Spiel zwischen 7 und 41 µm.</p>
+          </details>
+          <details>
+            <summary>Wie groß ist die Toleranz H7?</summary>
+            <p>Das hängt vom Nennmaß ab: bei Ø 10 mm 0 bis +15 µm, bei Ø 25 mm 0 bis +21 µm, bei Ø 50 mm 0 bis +25 µm (ISO 286-2). Die Bohrung H7 ist nie kleiner als das Nennmaß. Für jedes andere Maß liefert der Passungsrechner die Werte sofort.</p>
           </details>
           <details>
             <summary>Nach welchen Normen rechnet DT-ProfiPassung?</summary>
